@@ -1,0 +1,22 @@
+:is(.sim2,.sim3,.sim5) .lab-panel {margin-top:1.2rem}
+:is(.sim2,.sim3,.sim5) .sim-who {display:block;font-size:.875rem;line-height:1.5;font-weight:700;margin-bottom:.2rem}
+:is(.sim2,.sim3,.sim5) .sim-prompt {display:block;font-size:1rem;font-weight:600;line-height:1.4;margin:0 0 .55rem;color:var(--ink)}
+:is(.sim2,.sim3,.sim5) .sim-setting + .sim-setting {margin-top:1rem}
+:is(.sim2,.sim3,.sim5) .lab-choice {height:auto;white-space:normal;line-height:1.4;min-height:42px}
+:is(.sim2,.sim3,.sim5) .lab-note p {margin:.4rem 0 0;font-size:1rem}
+:is(.sim2,.sim5) .sim-stamp {text-align:center;color:var(--muted);font-size:.875rem;line-height:1.45;margin:.8rem 0 1.15rem}
+.sim2 .sim-thought {display:block;font-size:1.1rem;line-height:1.4;margin-top:.4rem}
+.sim2 .sim-reveal {margin-top:1rem}
+.sim2 [data-story][hidden] {display:none}
+.sim2 [data-story] p {margin:.7rem 0 0}
+.sim3 .sim-private {margin:.9rem 0 1.4rem;border-left:2px solid var(--accent);padding:.2rem 0 .2rem 1rem;line-height:1.5;font-style:italic}
+.sim3 [data-preview], .sim2 [data-thought], .sim2 [data-story] {margin-top:1.15rem}
+.sim5 .lab-buttons {display:grid;grid-template-columns:minmax(0,1fr);gap:.55rem}
+.sim5 .lab-choice {text-align:left;justify-content:flex-start;border-radius:13px;min-width:0}
+.sim5 .sim-tools {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem}
+.sim5 .sim-tools:not(:empty) {margin-top:1rem}
+.sim5 .sim-turn {margin:1.25rem 0 .75rem}
+.sim5 .sim-turn .sim-prompt {margin-top:.2rem}
+.sim5 [data-focus] {scroll-margin-block:6rem}
+.sim5 .lab-note strong {display:block;line-height:1.45}
+.sim5 .lab-chat {margin-top:.65rem;margin-bottom:.65rem}
